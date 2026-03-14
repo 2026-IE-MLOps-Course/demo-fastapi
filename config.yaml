@@ -1,0 +1,30 @@
+api:
+  title: "Toy Churn Risk API"
+  description: "Simple demo API to illustrate FastAPI, Pydantic validation, health checks, and prediction serving"
+  version: "1.0.0"
+
+problem:
+  identifier_column: "customer_id"
+
+demo_logic:
+  low_spend_threshold: 50.0
+  high_tickets_threshold: 3
+  high_late_payments_threshold: 2
+
+  low_spend_points: 30
+  high_tickets_points: 40
+  high_late_payments_points: 30
+
+  medium_risk_min_score: 40
+  high_risk_min_score: 70
+
+  high_risk_label: "High Risk"
+  medium_risk_label: "Medium Risk"
+  low_risk_label: "Low Risk"
+
+  high_risk_recommendation: "Call immediately"
+  medium_risk_recommendation: "Monitor and offer support"
+  low_risk_recommendation: "No action needed"
+
+logging:
+  level: "INFO"

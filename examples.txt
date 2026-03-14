@@ -1,0 +1,32 @@
+High risk
+{
+  "customer_id": "C-100",
+  "monthly_spend_eur": 20.0,
+  "support_tickets_last_30d": 5,
+  "late_payments_last_6m": 2
+}
+
+Low risk
+{
+  "customer_id": "C-200",
+  "monthly_spend_eur": 120.0,
+  "support_tickets_last_30d": 0,
+  "late_payments_last_6m": 0
+}
+
+Error (extra)
+{
+  "customer_id": "C-300",
+  "monthly_spend_eur": 80.0,
+  "support_tickets_last_30d": 1,
+  "late_payments_last_6m": 0,
+  "favorite_color": "blue"
+}
+
+Error (wrong type)
+{
+  "customer_id": "C-400",
+  "monthly_spend_eur": 80.0,
+  "support_tickets_last_30d": "five",
+  "late_payments_last_6m": 0
+}
